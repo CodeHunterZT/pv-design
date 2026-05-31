@@ -1,0 +1,15 @@
+DROP TABLE IF EXISTS dxf_exports;
+DROP TABLE IF EXISTS bracket_points;
+DROP TABLE IF EXISTS panel_instances;
+DROP TABLE IF EXISTS matrix_groups;
+ALTER TABLE IF EXISTS design_runs DROP CONSTRAINT IF EXISTS fk_design_runs_selected_candidate;
+DROP TABLE IF EXISTS design_candidates;
+DROP TABLE IF EXISTS design_runs;
+DROP TABLE IF EXISTS import_validation_results;
+DROP TABLE IF EXISTS site_objects;
+DROP TABLE IF EXISTS import_batches;
+DROP TABLE IF EXISTS bracket_supported_panels;
+DROP TABLE IF EXISTS bracket_configs;
+DROP TABLE IF EXISTS panel_configs;
+DROP TABLE IF EXISTS project_settings;
+DROP TABLE IF EXISTS projects;
